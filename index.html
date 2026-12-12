@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>კლუბი „ნორჩი მეცნიერები“ — ქუთაისის ნიკო ნიკოლაძის სკოლა-ლიცეუმი</title>
+  <link rel="icon" type="image/jpeg" href="./images/Screenshot%202026-12-08%20005658.jpg">
+
+  <meta name="description" content="ქუთაისის ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმის კლუბ „ნორჩი მეცნიერების“ სამეცნიერო არქივი, ექსპერიმენტები და პროექტები.">
+  <meta name="keywords" content="ნორჩი მეცნიერი, ნორჩი მეცნიერები, Norchi Metsnieri, Norchi Metsnierebi, Young Scientists Club, ნიკო ნიკოლაძის სკოლა-ლიცეუმი, ქუთაისი">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="კლუბი „ნორჩი მეცნიერები“ — ქუთაისის ნიკო ნიკოლაძის სკოლა-ლიცეუმი">
+  <meta property="og:description" content="ქუთაისის ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმის სამეცნიერო კლუბის ორწლიანი კვლევითი საქმიანობის არქივი.">
+  <meta property="og:type" content="website">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #181E4B;
+      --crimson: #B81D24;
+      --paper: #F7F6F2;
+      --ink: #1C202B;
+      --muted: #5A6072;
+    }
+
+    body {
+      font-family: 'Noto Sans Georgian', sans-serif;
+      background-color: var(--paper);
+      color: var(--ink);
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif-ka {
+      font-family: 'Noto Serif Georgian', Georgia, serif;
+    }
+
+    .nav-link {
+      color: var(--ink);
+      transition: color 0.18s ease;
+    }
+    .nav-link:hover {
+      color: var(--crimson);
+    }
+
+    .tab-btn {
+      padding-bottom: 0.75rem;
+      color: var(--muted);
+      border-bottom: 2px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+    .tab-btn:hover {
+      color: var(--navy);
+    }
+    .tab-btn.active {
+      color: var(--navy);
+      border-bottom-color: var(--crimson);
+    }
+
+    .archive-card {
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .archive-card:hover {
+      border-color: #C7C2B6;
+      transform: translateY(-2px);
+    }
+
+    .fade-in { animation: fadeIn 0.18s ease-out; }
+    .slide-up { animation: slideUp 0.22s ease-out; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <div class="bg-[#111536] text-slate-300 text-[11px] sm:text-xs border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-9 flex items-center justify-between gap-4">
+      <span class="truncate">ქუთაისის ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმი</span>
+      <a href="mailto:norchimetsnierebi@gmail.com" class="hidden sm:inline hover:text-white transition">
+        norchimetsnierebi@gmail.com
+      </a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-[#E2DFD6]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 min-w-0">
+        <div class="w-11 h-11 rounded-md border border-[#E2DFD6] bg-white flex items-center justify-center overflow-hidden shrink-0">
+          <img src="./images/Screenshot%202026-12-08%20005658.jpg" alt="სკოლა-ლიცეუმის ლოგო" class="w-full h-full object-contain p-0.5">
+        </div>
+        <div class="min-w-0">
+          <span class="font-serif-ka text-base sm:text-lg font-bold text-[#181E4B] block leading-tight truncate">
+            კლუბი „ნორჩი მეცნიერები“
+          </span>
+          <span class="text-[11px] text-[#5A6072] block truncate">
+            სამეცნიერო-კვლევითი არქივი • 2025–2027
+          </span>
+        </div>
+      </a>
+
+      <nav class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm font-medium shrink-0">
+        <a href="#upcoming-meeting" class="nav-link hidden sm:inline">შეხვედრა</a>
+        <a href="#archive" class="nav-link">არქივი</a>
+        <a href="#partnerships" class="nav-link hidden md:inline">პარტნიორები</a>
+        <a href="#contact" class="nav-link">კონტაქტი</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bg-white border-b border-[#E2DFD6]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-[#B81D24] mb-3">
+            ქუთაისის ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმი
+          </p>
+          <h1 class="font-serif-ka text-2xl sm:text-4xl lg:text-[40px] font-bold text-[#181E4B] leading-[1.22] mb-5">
+            სამეცნიერო ექსპერიმენტები, ლაბორატორიული კვლევები და STEM პროექტები
+          </h1>
+          <p class="text-sm sm:text-base text-[#4A5060] leading-relaxed max-w-xl mb-7">
+            კლუბ „ნორჩი მეცნიერების“ ბოლო ორი წლის სამეცნიერო საქმიანობა — ქიმიისა და ბიოლოგიის პრაქტიკული ცდები, საინჟინრო მაკეტები, საწარმოო ექსკურსიები და საუნივერსიტეტო შეხვედრები.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 mb-8">
+            <a href="#archive" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-[#B81D24] hover:bg-[#8F141A] text-white text-sm font-semibold transition">
+              <span>არქივის ნახვა</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </a>
+            <a href="#upcoming-meeting" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-[#D4D0C5] hover:border-[#181E4B] text-[#181E4B] text-sm font-semibold transition bg-[#F7F6F2]">
+              <span>მომავალი შეხვედრა</span>
+            </a>
+          </div>
+
+          <div class="pt-5 border-t border-[#E2DFD6] flex flex-wrap items-center gap-x-7 gap-y-2 text-xs sm:text-sm text-[#5A6072]">
+            <div><strong id="statTotal" class="text-[#181E4B] font-bold">14</strong> სამეცნიერო აქტივობა</div>
+            <span class="text-[#D4D0C5] hidden sm:inline">|</span>
+            <div><strong class="text-[#181E4B] font-bold">4</strong> მიმართულება</div>
+            <span class="text-[#D4D0C5] hidden sm:inline">|</span>
+            <div><strong id="statPhotos" class="text-[#181E4B] font-bold">80</strong> საარქივო ფოტო</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="grid grid-cols-12 gap-3">
+            <figure class="col-span-12 rounded-lg overflow-hidden border border-[#E2DFD6] bg-[#EFECE4]">
+              <img src="./images/Screenshot%202026-12-08%20082503.png" alt="საბუნებისმეტყველო კვირეული და STEM ფესტივალი" class="w-full h-56 sm:h-64 object-cover">
+            </figure>
+            <figure class="col-span-7 rounded-lg overflow-hidden border border-[#E2DFD6] bg-[#EFECE4]">
+              <img src="./images/Screenshot%202026-12-08%20081559.png" alt="ქიმიური ექსპერიმენტი ლაბორატორიაში" class="w-full h-32 sm:h-36 object-cover">
+            </figure>
+            <div class="col-span-5 rounded-lg border border-[#E2DFD6] bg-[#F7F6F2] p-3.5 flex flex-col justify-between">
+              <div class="w-12 h-12 rounded bg-white border border-[#E2DFD6] flex items-center justify-center overflow-hidden">
+                <img src="./images/Screenshot%202026-12-08%20005658.jpg" alt="სკოლის ლოგო" class="w-full h-full object-contain p-0.5">
+              </div>
+              <div>
+                <div class="text-[11px] font-semibold text-[#B81D24]">2025–2027</div>
+                <div class="text-xs font-bold text-[#181E4B] leading-snug mt-0.5">ქიმია, ბიოლოგია და STEM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="upcoming-meeting" class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 w-full">
+    <div class="bg-[#EFECE4] border border-[#DDD8CB] border-l-4 border-l-[#B81D24] rounded-md px-5 py-5 sm:px-7 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+      <div class="flex items-start gap-4">
+        <div class="bg-[#181E4B] text-white rounded px-3.5 py-2.5 text-center shrink-0 min-w-[62px]">
+          <div id="meetingMonth" class="text-[10px] font-bold uppercase tracking-wider text-slate-300"></div>
+          <div id="meetingDay" class="font-serif-ka text-2xl font-bold leading-none mt-1"></div>
+        </div>
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-[#B81D24] mb-1">
+            მომდევნო შეხვედრა
+          </div>
+          <h2 id="meetingTitle" class="font-serif-ka text-lg sm:text-xl font-bold text-[#181E4B] leading-snug"></h2>
+          <p id="meetingNote" class="text-xs sm:text-sm text-[#4A5060] mt-1"></p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap lg:flex-nowrap items-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-[#1C202B] lg:border-l lg:border-[#D4CFC2] lg:pl-6 shrink-0">
+        <div class="flex items-center gap-2">
+          <i data-lucide="calendar" class="w-4 h-4 text-[#B81D24] shrink-0"></i>
+          <span id="meetingDate" class="font-semibold"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i data-lucide="clock" class="w-4 h-4 text-[#B81D24] shrink-0"></i>
+          <span id="meetingTime" class="font-semibold"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i data-lucide="map-pin" class="w-4 h-4 text-[#B81D24] shrink-0"></i>
+          <span id="meetingPlace" class="font-semibold text-[#181E4B]"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="archive" class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12 flex-1 w-full">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 class="font-serif-ka text-2xl sm:text-3xl font-bold text-[#181E4B]">კლუბის აქტივობების არქივი</h2>
+        <p id="archiveSubtitle" class="text-xs sm:text-sm text-[#5A6072] mt-1"></p>
+      </div>
+      <div class="relative w-full md:w-64">
+        <input type="text" id="searchInput" placeholder="ძიება არქივში..." class="w-full pl-9 pr-3.5 py-2 text-sm bg-white border border-[#D8D4C9] rounded-md focus:outline-none focus:border-[#181E4B]">
+        <span class="absolute left-3 top-2.5 text-[#7A8092] pointer-events-none">
+          <i data-lucide="search" class="w-4 h-4"></i>
+        </span>
+      </div>
+    </div>
+
+    <div class="border-b border-[#E2DFD6] mb-8 overflow-x-auto">
+      <div id="categoryTabs" class="flex items-center gap-6 min-w-max text-xs sm:text-sm font-semibold"></div>
+    </div>
+
+    <div id="featuredCard" class="mb-8"></div>
+    <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16"></div>
+
+    <section id="partnerships" class="pt-12 border-t border-[#E2DFD6] mb-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-7">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[#B81D24] mb-1.5">თანამშრომლობა</p>
+          <h2 class="font-serif-ka text-2xl sm:text-3xl font-bold text-[#181E4B]">აკადემიური პარტნიორობა</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-[#5A6072] max-w-md">
+          ერთობლივი ვორქშოპები, სამეცნიერო შეხვედრები და საგანმანათლებლო აქტივობები პარტნიორ დაწესებულებებთან.
+        </p>
+      </div>
+
+      <div id="partnersGrid" class="grid grid-cols-1 gap-6"></div>
+    </section>
+
+    <section id="contact" class="pt-12 border-t border-[#E2DFD6]">
+      <div class="bg-white border border-[#E2DFD6] rounded-lg p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-[#B81D24] mb-1.5">კონტაქტი</p>
+          <h2 class="font-serif-ka text-2xl font-bold text-[#181E4B] mb-2">დაგვიკავშირდით</h2>
+          <p class="text-sm text-[#5A6072] leading-relaxed mb-5 max-w-xl">
+            ერთობლივი სამეცნიერო პროექტების, კონფერენციების, ლაბორატორიული შეხვედრებისა და თანამშრომლობის საკითხებზე მოგვწერეთ კლუბის ოფიციალურ ელფოსტაზე.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="mailto:norchimetsnierebi@gmail.com" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-[#181E4B] hover:bg-[#B81D24] text-white text-sm font-semibold transition">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              <span>norchimetsnierebi@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 lg:border-l lg:border-[#E2DFD6] lg:pl-8 space-y-4 text-sm">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#5A6072] mb-1">სასწავლო დაწესებულება</div>
+            <div class="font-semibold text-[#181E4B]">ქ. ქუთაისი, ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმი</div>
+          </div>
+          <div class="pt-3 border-t border-[#EFECE4]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#5A6072] mb-1">კლუბის პრეზიდენტი (2026–2027)</div>
+            <div class="font-semibold text-[#181E4B]">ლაზარე ფრუიძე</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#111536] text-slate-300 py-7 mt-12 border-t-2 border-[#B81D24]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-center sm:text-left">
+      <div>
+        <span class="text-white font-semibold">ქუთაისის ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმი</span> — კლუბი „ნორჩი მეცნიერები“
+      </div>
+      <div class="text-slate-400">
+        © 2025–2027 • შექმნილია კლუბ „ნორჩი მეცნიერების“ მიერ (2026–2027)
+      </div>
+    </div>
+  </footer>
+
+  <div id="detailModal" class="fixed inset-0 z-50 hidden fade-in bg-[#111536]/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5">
+    <div class="slide-up bg-white w-full max-w-4xl max-h-[92vh] rounded-lg shadow-2xl overflow-hidden flex flex-col border border-[#D4D0C5]">
+      <div class="px-5 py-3.5 bg-[#F7F6F2] border-b border-[#E2DFD6] flex items-center justify-between gap-3 shrink-0">
+        <div class="flex items-center gap-3 text-xs font-semibold text-[#5A6072]">
+          <span id="modalIndex" class="text-[#B81D24] font-bold"></span>
+          <span>•</span>
+          <span id="modalCat" class="text-[#181E4B]"></span>
+        </div>
+        <button id="btnCloseModal" class="w-8 h-8 rounded hover:bg-[#E2DFD6] text-[#181E4B] flex items-center justify-center transition cursor-pointer" aria-label="დახურვა">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-8 overflow-y-auto space-y-6 flex-1">
+        <div>
+          <div id="modalMeta" class="text-xs font-semibold text-[#B81D24] mb-2"></div>
+          <h2 id="modalTitle" class="font-serif-ka text-xl sm:text-2xl font-bold text-[#181E4B] leading-snug"></h2>
+        </div>
+
+        <div id="modalText" class="space-y-3.5 text-[#2C3140] text-sm sm:text-base leading-relaxed"></div>
+        <div id="modalFacts" class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1"></div>
+
+        <div id="modalGalleryWrap" class="border-t border-[#E2DFD6] pt-6">
+          <h3 class="font-serif-ka text-base font-bold text-[#181E4B] mb-4">ფოტოგალერეა</h3>
+          <div id="modalGallery" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 bg-[#F7F6F2] border-t border-[#E2DFD6] flex items-center justify-between gap-3 shrink-0">
+        <button id="btnPrevItem" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded border border-[#D4D0C5] bg-white hover:border-[#181E4B] text-[#181E4B] font-semibold text-xs sm:text-sm transition cursor-pointer">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>წინა</span>
+        </button>
+
+        <div id="modalDots" class="hidden sm:flex items-center gap-1.5"></div>
+
+        <button id="btnNextItem" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-[#181E4B] hover:bg-[#B81D24] text-white font-semibold text-xs sm:text-sm transition cursor-pointer">
+          <span>შემდეგი</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox" class="fixed inset-0 z-[60] hidden fade-in bg-black/92 flex items-center justify-center p-4">
+    <button id="btnCloseLb" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-[#B81D24] text-white flex items-center justify-center transition cursor-pointer" aria-label="დახურვა">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <button id="btnPrevLb" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition cursor-pointer" aria-label="წინა ფოტო">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <figure class="max-w-5xl max-h-[88vh] flex flex-col items-center">
+      <img id="lbImg" src="" alt="" class="max-h-[78vh] max-w-full rounded shadow-2xl object-contain">
+      <figcaption id="lbCaption" class="text-white/90 text-sm mt-3 text-center px-4"></figcaption>
+    </figure>
+    <button id="btnNextLb" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition cursor-pointer" aria-label="შემდეგი ფოტო">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+  </div>
+
+  <script>
+    const $ = id => document.getElementById(id);
+
+    const nextMeeting = {
+      month: 'დეკ',
+      day: '11',
+      title: 'კლუბ „ნორჩი მეცნიერების“ მორიგი სამუშაო შეხვედრა',
+      date: 'პარასკევი, 11 დეკემბერი',
+      time: '15:00 საათი',
+      place: 'ქიმიის ლაბორატორია',
+      note: 'დასწრება თავისუფალია კლუბის წევრებისა და დაინტერესებული მოსწავლეებისთვის.'
+    };
+
+    const categories = [
+      {
+        id: 'all',
+        name: 'ყველა მიმართულება',
+        label: 'ყველა',
+        desc: 'სკოლის სამეცნიერო კლუბის ოთხივე მიმართულების ერთიანი არქივი.'
+      },
+      {
+        id: 'chemistry',
+        name: 'ქიმია და ლაბორატორიული კვლევები',
+        label: 'ქიმია და ლაბორატორია',
+        desc: 'მინერალების გამოფენა, ლაბორატორიული უსაფრთხოება, pH-ის კვლევა და ნეიტრალიზაციის რეაქციები.'
+      },
+      {
+        id: 'biology',
+        name: 'ბიოლოგია, გენეტიკა და მედიცინა',
+        label: 'ბიოლოგია და მედიცინა',
+        desc: 'მიკროორგანიზმების კვლევა, დნმ-ის გამოყოფა, გენეტიკის სემინარები და პირველადი დახმარება.'
+      },
+      {
+        id: 'stem',
+        name: 'STEM, ტექნოლოგიები და ინჟინერია',
+        label: 'STEM და ინჟინერია',
+        desc: 'მექანიზმების ინჟინერია, STEM ფესტივალი და შემოქმედებითი სამეცნიერო მოდელების გამოფენა.'
+      },
+      {
+        id: 'outreach',
+        name: 'ვიზიტები, პროექტები და მეცნიერების ისტორია',
+        label: 'ვიზიტები და პროექტები',
+        desc: 'საწარმოო ექსკურსიები, საუნივერსიტეტო პროექტები და დიდ მეცნიერთა მემკვიდრეობა.'
+      }
+    ];
+
+    const activities = [
+      {
+        id: 'minerals-exhibition',
+        category: 'chemistry',
+        date: '6 თებერვალი',
+        title: 'მინერალური ქვების გამოფენა და კვლევა',
+        summary: 'სამეცნიერო კლუბის წევრებმა მოაწყვეს მინერალების გამოფენა და წარადგინეს პროექტები მათი ქიმიური შემადგენლობისა და გამოყენების შესახებ.',
+        body: [
+          '6 თებერვალს ნიკო ნიკოლაძის სახელობის სკოლა-ლიცეუმში სამეცნიერო კლუბ „ნორჩი მეცნიერების“ მორიგი შეხვედრა გაიმართა.',
+          'მინერალები ბუნებრივად წარმოქმნილი, უცვლელი ქიმიური შემადგენლობის მქონე მყარი ნაერთებია. მათი შემადგენლობა მასში შემავალ ქიმიურ ელემენტებზეა დამოკიდებული. მინერალებს ფართო გამოყენება აქვს სამრეწველო, სამედიცინო, სამშენებლო და სხვა დარგებში.',
+          'ჩვენმა ნორჩმა მეცნიერებმა მოაწყვეს მინერალების გამოფენა, მოამზადეს პროექტები საინტერესო მინერალების გამოყენების შესახებ და ისინი დაინტერესებულ აუდიტორიას გააცნეს.'
+        ],
+        facts: [
+          { label: 'თემატიკა', value: 'მინერალების ქიმიური შემადგენლობა და რესურსული მნიშვნელობა' },
+          { label: 'ფორმატი', value: 'მინერალების გამოფენა და მოსწავლეთა პრეზენტაციები' }
+        ]
+      },
+      {
+        id: 'car-engine-stem',
+        category: 'stem',
+        date: 'STEM პროექტი',
+        title: 'STEM პროექტი: „როგორ მუშაობს მანქანა?“',
+        summary: 'მე-10 კლასის მოსწავლე ტიმოთე მდივანმა კლუბს წარუდგინა საინჟინრო პროექტი ძრავის მოწყობის, ენერგიის გარდაქმნისა და გაგრილების სისტემის შესახებ.',
+        body: [
+          'როგორ მუშაობს მანქანა? როგორ არის მოწყობილი ძრავა? როგორ გარდაიქმნება საწვავი მექანიკურ ენერგიად? როგორ და რისთვის მუშაობს მანქანის გაგრილების სისტემა?',
+          'ამ და მრავალ სხვა საკითხზე გვესაუბრა კლუბის წევრი, მე-10 კლასის მოსწავლე ტიმოთე მდივანი, რომელმაც წარადგინა პროექტი „როგორ მუშაობს მანქანა?“.',
+          'მონაწილეებს გაუჩნდათ საინტერესო კითხვები მანქანის უსაფრთხოებასა და ენერგიის ალტერნატიულ წყაროებთან დაკავშირებით. შეხვედრამ ინტერაქტიულად და შემეცნებითად ჩაიარა.'
+        ],
+        facts: [
+          { label: 'მომხსენებელი', value: 'ტიმოთე მდივანი (მე-10 კლასი)' },
+          { label: 'დისკუსია', value: 'უსაფრთხოების სისტემები და ენერგიის ალტერნატიული წყაროები' }
+        ]
+      },
+      {
+        id: 'lab-safety-training',
+        category: 'chemistry',
+        date: 'პრაქტიკული სწავლება',
+        title: 'ქიმიური აღჭურვილობის გამოყენება და ლაბორატორიული უსაფრთხოება',
+        summary: 'კლუბის წევრებმა ახალბედა მონაწილეებს შეასწავლეს ქიმიური ჭურჭლის გამოყენებისა და ექსპერიმენტების უსაფრთხოდ ჩატარების წესები.',
+        body: [
+          'კლუბ „ნორჩი მეცნიერების“ წევრებმა ახალბედა მონაწილეებს ასწავლეს, როგორ გამოიყენონ ქიმიური აღჭურვილობა და ჩაატარონ ექსპერიმენტები.',
+          'ექსპერიმენტის წარმატებით ჩატარებისთვის აუცილებელია დეტალური პროცედურის დაცვა, საჭირო მასალებისა და აღჭურვილობის მომზადება და უსაფრთხოების წესების გათვალისწინება.',
+          'ცდის ბოლოს აუცილებელია სამუშაო სივრცის დასუფთავება და ქიმიური ნარჩენების სწორად დამუშავება.'
+        ],
+        facts: [
+          { label: 'მთავარი უნარები', value: 'აღჭურვილობის მომზადება და პროცედურული სიზუსტე' },
+          { label: 'ეკოსტანდარტი', value: 'ლაბორატორიის დასუფთავება და ნარჩენების უსაფრთხოდ დამუშავება' }
+        ]
+      },
+      {
+        id: 'ph-drinks-research',
+        category: 'chemistry',
+        date: 'კვლევითი ექსპერიმენტი',
+        title: 'ყოველდღიური სასმელების pH-ის დადგენა და მათი გავლენა ჯანმრთელობაზე',
+        summary: 'კლუბის წევრებმა გამოიკვლიეს კოკა-კოლის, რძის, ჩაის, წვენების, მინერალური წყლის, ძმრისა და სოდის ხსნარის მჟავა-ტუტოვანი ბალანსი.',
+        body: [
+          'რა არის pH? ჩვენი ორგანიზმის რომელ ნაწილებშია მნიშვნელოვანი მუდმივი pH-ის შენარჩუნება? რატომ უნდა გავითვალისწინოთ იმ სასმელებისა და საკვების pH, რომლებსაც ყოველდღიურად მივირთმევთ?',
+          'კლუბ „ნორჩი მეცნიერების“ წევრები დაინტერესდნენ ამ საკითხებით და ექსპერიმენტულად დაადგინეს pH-ის დონე კოკა-კოლაში, რძეში, ჩაიში, ლიმონის წვენში, ვაშლის წვენში, მინერალურ წყალში, ძმარსა და სოდის ხსნარში.',
+          'კვლევის დასკვნა: გაზიან სასმელებში pH-ის დონე საკმაოდ დაბალია (pH 2,5–3), ანუ მჟავიანობა მაღალია. ამიტომ მათი ხშირი მიღება მავნებელია კბილებისა და კუჭისთვის.'
+        ],
+        facts: [
+          { label: 'საკვლევი ნიმუშები', value: 'კოკა-კოლა, რძე, ჩაი, ლიმონისა და ვაშლის წვენები, ძმარი, სოდის ხსნარი' },
+          { label: 'მთავარი დასკვნა', value: 'გაზიანი სასმელების pH 2,5–3-ია (მაღალი მჟავიანობა)' }
+        ]
+      },
+      {
+        id: 'noka-factory-visit',
+        category: 'outreach',
+        date: 'საგანმანათლებლო ვიზიტი',
+        title: 'ვიზიტი ლიმონათის საწარმო „ნოკაში“',
+        summary: 'მოსწავლეები ადგილზე გაეცნენ წყლის ფილტრაციის, სიროფის დამზადების, კარბონაციისა და ბოთლებში ჩამოსხმის სრულ ტექნოლოგიურ ციკლს.',
+        body: [
+          'როგორ ხდება წყლის ფილტრაცია და გაზიანი სასმელისთვის მომზადება? როგორ მზადდება შაქრის სიროფი, როგორ ჩერდება დაბალ ტემპერატურაზე და როგორ მიმდინარეობს სასმელების კარბონაცია (CO₂-ით გაჯერება)?',
+          'ამ კითხვებით დაინტერესდნენ ჩვენი კლუბის წევრები და ეწვივნენ ლიმონათის საწარმო „ნოკას“, სადაც გაზიანი სასმელების წარმოების ტექნოლოგიის ყველა ეტაპი იხილეს — ბოთლების დაბერვიდან ეტიკეტირებასა და დასაწყობებამდე.',
+          'ვიზიტის დასასრულს კლუბის წევრებმა სხვადასხვა არომატის სასმელი დააგემოვნეს, საწარმო „ნოკას“ დირექციამ კი პატარა სტუმრები ლიმონათით დაასაჩუქრა.'
+        ],
+        facts: [
+          { label: 'ტექნოლოგიური ეტაპები', value: 'ფილტრაცია, სიროფის მომზადება, CO₂ კარბონაცია, შეფუთვა' },
+          { label: 'მასპინძელი', value: 'ლიმონათის საწარმო „ნოკა“' }
+        ]
+      },
+      {
+        id: 'microorganisms-grade3',
+        category: 'biology',
+        date: 'ბუნების გაკვეთილი',
+        title: 'მიკროორგანიზმების სამყარო — გაკვეთილი III ა კლასისთვის',
+        summary: 'კლუბის წევრებმა დაამზადეს მიკროსკოპული პრეპარატები და III ა კლასის მოსწავლეებს ბაქტერიები, ერთუჯრედიანები და სახალისო ცდები აჩვენეს.',
+        body: [
+          'ნორჩი მეცნიერები მიკროორგანიზმებით დაინტერესდნენ და ერთუჯრედიანების დასათვალიერებლად მიკროსკოპული პრეპარატები დაამზადეს.',
+          'კლუბ „ნორჩი მეცნიერების“ წევრებმა III ა კლასის მოსწავლეებს ბუნების საინტერესო გაკვეთილი ჩაუტარეს. პატარებმა მიკროსკოპში ბაქტერიები და ერთუჯრედიანები დაათვალიერეს და სახალისო ექსპერიმენტებში მიიღეს მონაწილეობა.',
+          'აქტივობამ ძალიან ხალისიანად და შემეცნებითად ჩაიარა.'
+        ],
+        facts: [
+          { label: 'ხელმძღვანელი', value: 'სოფიო გაჩეჩილაძე' },
+          { label: 'აუდიტორია', value: 'III ა კლასის მოსწავლეები (თანატოლთა განათლება)' }
+        ]
+      },
+      {
+        id: 'dna-extraction-banana',
+        category: 'biology',
+        date: 'მოლეკულური ბიოლოგია',
+        title: '„მცირე ექსპერიმენტი — დიდი აღმოჩენა!“: დნმ-ის გამოყოფა ბანანიდან',
+        summary: 'ნორჩმა მეცნიერებმა მოლეკულური ბიოლოგიის საბაზო მეთოდით საკუთარი თვალით იხილეს ბანანიდან გამოყოფილი გენეტიკური მასალა.',
+        body: [
+          'გენეტიკური მასალა საკუთარი თვალით ვიხილეთ!',
+          'ნორჩი მეცნიერები მოლეკულური ბიოლოგიის ერთ-ერთი საბაზო მეთოდით — დნმ-ის მოლეკულის გამოყოფით დაინტერესდნენ.',
+          'დნმ არის მოლეკულა, რომელიც ინახავს ცოცხალი ორგანიზმის გენეტიკურ ინფორმაციას და მას თაობიდან თაობას გადასცემს. პრაქტიკული ცდის შედეგად მონაწილეებმა წარმატებით შეძლეს ბანანიდან დნმ-ის მოლეკულის გამოყოფა.'
+        ],
+        facts: [
+          { label: 'მეთოდი', value: 'უჯრედული მემბრანების დაშლა და დნმ-ის პრეციპიტაცია' },
+          { label: 'შედეგი', value: 'ვიზუალურად გამოყოფილი დნმ-ის ძაფები' }
+        ]
+      },
+      {
+        id: 'down-syndrome-awareness',
+        category: 'biology',
+        date: 'საერთაშორისო შეხვედრა',
+        title: 'სტუმრები მედიცინის ფაკულტეტიდან: შეხვედრა დაუნის სინდრომის შესახებ',
+        summary: 'ევროპის ცენტრალური უნივერსიტეტის მედიცინის ფაკულტეტის სტუდენტებმა ინგლისურ ენაზე ისაუბრეს 21-ე ქრომოსომის გენეტიკურ თავისებურებებზე.',
+        body: [
+          'ევროპის ცენტრალური უნივერსიტეტის მედიცინის ფაკულტეტის სტუდენტები ნორჩ მეცნიერებს შეხვდნენ და მოსწავლეთა ცნობიერების ასამაღლებლად დაუნის სინდრომის შესახებ ინგლისურ ენაზე ესაუბრნენ.',
+          'დაუნის სინდრომი გენეტიკური მდგომარეობაა, რომელიც დამატებითი 21-ე ქრომოსომით არის გამოწვეული. სათანადო მხარდაჭერითა და განათლებით დაუნის სინდრომის მქონე ადამიანები სრულფასოვან და აქტიურ ცხოვრებას ეწევიან.',
+          'მოხსენებები წარადგინეს მარიამ ხეთერელმა („პრენატალური დიაგნოსტიკა და სიცოცხლის უფლება“) და პრაკაშ კატიკერაჯულამ („გადაწყვეტილების მიღების უნარი: დაუნის სინდრომის გავლენა კოგნიტურ განვითარებაზე“).'
+        ],
+        facts: [
+          { label: 'მომხსენებლები', value: 'მარიამ ხეთერელი და პრაკაშ კატიკერაჯულა (CUE)' },
+          { label: 'სამუშაო ენა', value: 'ინგლისური (გენეტიკა და ბიოეთიკა)' }
+        ]
+      },
+      {
+        id: 'stem-festival-may7',
+        category: 'stem',
+        date: '7 მაისი',
+        title: 'საბუნებისმეტყველო კვირეული და STEM ფესტივალი',
+        summary: 'VIII ბ კლასის მოსწავლეებმა „მარტივი მექანიზმების“ შესახებ პრეზენტაციები წარადგინეს, კლუბმა კი ქიმიური და ფიზიკური ცდების გამოფენა გამართა.',
+        body: [
+          '7 მაისს, საბუნებისმეტყველო მეცნიერებათა კვირეულის ფარგლებში, კლუბ „ნორჩი მეცნიერების“ ორგანიზებით STEM ფესტივალი გაიმართა, რომელმაც მოსწავლეებს მეცნიერებისა და ტექნოლოგიების სამყაროში შემეცნებითი გარემო შეუქმნა.',
+          'ფესტივალში აქტიურად მონაწილეობდნენ VIII ბ კლასის მოსწავლეები, რომლებმაც მრავალფეროვანი პრეზენტაციები წარმოადგინეს თემაზე „მარტივი მექანიზმები“ და მათი გამოყენება ყოველდღიურ ცხოვრებაში.',
+          'ღონისძიების ფარგლებში ასევე ჩატარდა სახალისო ქიმიური და ფიზიკური ექსპერიმენტების გამოფენა.'
+        ],
+        facts: [
+          { label: 'ორგანიზატორები', value: 'სოფიო გაჩეჩილაძე, ვალენტინა კვარაცხელია, მარინა კვახაძე' },
+          { label: 'მონაწილეები', value: 'VIII ბ კლასი და კლუბ „ნორჩი მეცნიერების“ წევრები' }
+        ]
+      },
+      {
+        id: 'first-aid-training-may8',
+        category: 'biology',
+        date: '8 მაისი',
+        title: 'პრაქტიკული ტრენინგი „პირველადი დახმარება“ უნივერსიტეტში',
+        summary: 'ევროპის ცენტრალურ უნივერსიტეტში კლუბის წევრებმა შეისწავლეს გადაუდებელი რეაგირება, სისხლდენის შეჩერება და გულ-ფილტვის რეანიმაცია (CPR).',
+        body: [
+          '8 მაისს ევროპის ცენტრალურ უნივერსიტეტში სტუდენტური ინიციატივების კონკურსში გამარჯვებული პროექტი „პირველადი დახმარება“ გაიმართა, რომელსაც კლუბ „ნორჩი მეცნიერების“ წევრები ესტუმრნენ.',
+          'მედიცინის ფაკულტეტის საერთაშორისო სტუდენტების ორგანიზებით ჩატარებული შეხვედრა როგორც თეორიულ, ისე პრაქტიკულ ნაწილს მოიცავდა.',
+          'მონაწილეებმა მნიშვნელოვანი ცოდნა მიიღეს გადაუდებელ სიტუაციებში სწორი რეაგირების, დაზარალებულის მდგომარეობის შეფასების, სისხლდენის შეჩერებისა და გულ-ფილტვის რეანიმაციის (CPR) საბაზო ტექნიკის შესახებ.'
+        ],
+        facts: [
+          { label: 'მასპინძელი', value: 'ევროპის ცენტრალური უნივერსიტეტი (CUE)' },
+          { label: 'პრაქტიკული უნარები', value: 'CPR რეანიმაცია, სისხლდენის შეჩერება, პირველადი შეფასება' }
+        ]
+      },
+      {
+        id: 'creative-models-exhibition',
+        category: 'stem',
+        date: 'VII–X კლასები',
+        title: 'შემოქმედებითი მოდელების გამოფენა ქიმიაში, ბიოლოგიასა და ფიზიკაში',
+        summary: 'VII–X კლასების მოსწავლეებმა საავტორო სამეცნიერო მაკეტები, იდეები და გენეტიკური კვლევები წარადგინეს.',
+        body: [
+          'კლუბ „ნორჩი მეცნიერების“ ინიციატივით ჩატარდა შემოქმედებითი მოდელების გამოფენა ქიმიაში, ბიოლოგიასა და ფიზიკაში.',
+          'VII–X კლასების მოსწავლეებმა თავიანთი ხელნაკეთი ნამუშევრები, სამეცნიერო იდეები და გენეტიკური კვლევები წარადგინეს.',
+          'მონაწილეებმა ღრმა თეორიული ცოდნა, კრეატიულობა და საინჟინრო-საბუნებისმეტყველო მეცნიერებებისადმი დიდი ინტერესი წარმოაჩინეს.'
+        ],
+        facts: [
+          { label: 'ორგანიზატორები', value: 'სოფიო გაჩეჩილაძე, ნანა ქებულია, მარინა კვახაძე' },
+          { label: 'ჩართულობა', value: 'VII–X კლასების მოსწავლეთა ინდივიდუალური და გუნდური მოდელები' }
+        ]
+      },
+      {
+        id: 'acids-bases-neutralization',
+        category: 'chemistry',
+        date: 'ქიმიის ლაბორატორია',
+        title: '„ქიმია ჩვენს ყოველდღიურ ცხოვრებაში — მჟავები, ტუტეები და ნეიტრალიზაცია“',
+        summary: 'მოსწავლეებმა შეისწავლეს კუჭის მარილმჟავის (HCl) მოქმედება, ანტაციდების ქიმიური საფუძველი და ჩაატარეს ცდები ინდიკატორებით.',
+        body: [
+          'გულძმარვა წვის შეგრძნებაა, რომელიც კუჭის მჟავე შიგთავსის (მარილმჟავის — HCl) საყლაპავში დაბრუნებით არის გამოწვეული. მის შესამსუბუქებლად გამოიყენება ანტაციდები — ნივთიერებები, რომლებიც კუჭის მჟავას ანეიტრალებს.',
+          'შეხვედრის ფარგლებში მოსწავლეებმა შეისწავლეს მჟავებისა და ტუტეების თვისებები, გამოიკვლიეს მჟავა, ტუტე და ნეიტრალური არეები და დააკვირდნენ pH-ის მაჩვენებლის ცვლილებას.',
+          'ინდიკატორების გამოყენებით მოსწავლეებმა პრაქტიკულად განახორციელეს ნეიტრალიზაციის რეაქცია და ანტაციდების მოქმედების ქიმიური საფუძველი გამოიკვლიეს.'
+        ],
+        facts: [
+          { label: 'ქიმიური პროცესი', value: 'მჟავა + ტუტე → ნეიტრალიზაციის რეაქცია' },
+          { label: 'პრაქტიკული კავშირი', value: 'HCl-ისა და ანტაციდების მოქმედების მექანიზმი' }
+        ]
+      },
+      {
+        id: 'scientific-dialogue-2026',
+        category: 'outreach',
+        date: '2026–2027 პროექტი',
+        title: 'პროექტი „სამეცნიერო დიალოგი — სკოლიდან უნივერსიტეტამდე“',
+        summary: 'კლუბი ჩაერთო აწსუ-ს, BTU-სა და რუსთაველის ფონდის ერთობლივ პროექტში და ჩაატარა მაგნიუმის წვისა და ინდიკატორების ექსპერიმენტები.',
+        body: [
+          'პროექტი IX–XII კლასების მოსწავლეებისთვის არის განკუთვნილი და STEM სფეროს, კვლევებისა და ინოვაციების პოპულარიზაციას ისახავს მიზნად. მასში მონაწილეობს აკაკი წერეთლის სახელმწიფო უნივერსიტეტი (აწსუ), ბიზნესისა და ტექნოლოგიების უნივერსიტეტი (BTU) და შოთა რუსთაველის საქართველოს ეროვნული სამეცნიერო ფონდი.',
+          '2026–2027 წლებში მოსწავლეებს ელით ონლაინ „STEM შაბათობები“, შეხვედრები მეცნიერებთან, პრაქტიკული ვორქშოპები და STEM ელჩების ქსელში გაწევრების შესაძლებლობა.',
+          'კლუბმა უკვე დაისახა სამომავლო მიზნები და ორი შთამბეჭდავი ექსპერიმენტიც ჩაატარა: მაგნიუმის წვა (ელვარე ნათებაზე დაკვირვება) და ტუტისა და მჟავის ურთიერთქმედება ინდიკატორის მეშვეობით.'
+        ],
+        facts: [
+          { label: 'პარტნიორები', value: 'აწსუ, BTU და შოთა რუსთაველის ეროვნული სამეცნიერო ფონდი' },
+          { label: 'ჩატარებული ცდები', value: 'მაგნიუმის წვა და მჟავა-ტუტოვანი ინდიკატორული რეაქცია' }
+        ]
+      },
+      {
+        id: 'marie-curie-anniversary',
+        category: 'outreach',
+        date: '7 ნოემბერი',
+        title: 'მარი სკლოდოვსკა-კიურის დაბადების დღისადმი მიძღვნილი შეხვედრა',
+        summary: 'ქიმიის კლუბმა აღნიშნა ორგზის ნობელიანტი მეცნიერის იუბილე, რომელმაც პოლონიუმი და რადიუმი აღმოაჩინა.',
+        body: [
+          '7 ნოემბერს მარი სკლოდოვსკა-კიურის დაბადების დღეა — ქალისა, რომელმაც მეცნიერების ისტორია სამუდამოდ შეცვალა. იგი 1867 წელს ვარშავაში დაიბადა და პარიზში, სორბონის უნივერსიტეტში, პიერ კიურისთან ერთად ორი ახალი ელემენტი — პოლონიუმი და რადიუმი — აღმოაჩინა.',
+          'მარი კიური დღემდე ერთადერთი მეცნიერია, რომელმაც ნობელის პრემია ორ სხვადასხვა დარგში — ფიზიკასა (1903) და ქიმიაში (1911) — მიიღო.',
+          '„ცხოვრებაში არაფრის უნდა გვეშინოდეს, ყველაფერი მხოლოდ უნდა გვესმოდეს.“ — ჩვენი ქიმიის კლუბიც უერთდება ამ დღეს და გვჯერა, რომ მისი თავდადება კიდევ მრავალ ახალგაზრდა მკვლევარს შთააგონებს.'
+        ],
+        facts: [
+          { label: 'აღმოჩენები', value: 'პოლონიუმი (Po), რადიუმი (Ra) და რადიოაქტიურობის თეორია' },
+          { label: 'ნობელის პრემია', value: 'ფიზიკა (1903) და ქიმია (1911)' }
+        ]
+      }
+    ];
+
+    const galleryMap = {
+      'minerals-exhibition': [
+        { src: './images/Screenshot 2026-12-08 080949.png', caption: 'მინერალური ქვების გამოფენა' },
+        { src: './images/Screenshot 2026-12-08 080959.png', caption: 'მინერალების კვლევა და პრეზენტაცია' },
+        { src: './images/Screenshot 2026-12-08 081009.png', caption: 'ნორჩი მეცნიერები გამოფენაზე' },
+        { src: './images/Screenshot 2026-12-08 081046.png', caption: 'ქიმიური შემადგენლობის განხილვა' },
+        { src: './images/Screenshot 2026-12-08 081056.png', caption: 'მინერალების ნიმუშები' },
+        { src: './images/Screenshot 2026-12-08 081107.png', caption: 'პროექტის წარდგენა' }
+      ],
+      'car-engine-stem': [
+        { src: './images/Screenshot 2026-12-08 081331.png', caption: 'STEM პროექტი: „როგორ მუშაობს მანქანა?“' },
+        { src: './images/Screenshot 2026-12-08 081435.png', caption: 'ძრავის მოწყობის პრეზენტაცია' },
+        { src: './images/Screenshot 2026-12-08 081443.png', caption: 'ენერგიის გარდაქმნის განხილვა' },
+        { src: './images/Screenshot 2026-12-08 081450.png', caption: 'დისკუსია ალტერნატიულ ენერგიაზე' },
+        { src: './images/Screenshot 2026-12-08 081458.png', caption: 'შეხვედრის მონაწილეები' }
+      ],
+      'lab-safety-training': [
+        { src: './images/Screenshot 2026-12-08 081509.png', caption: 'ლაბორატორიული აღჭურვილობის გაცნობა' },
+        { src: './images/Screenshot 2026-12-08 081517.png', caption: 'ქიმიური ჭურჭლის სწორად გამოყენება' },
+        { src: './images/Screenshot 2026-12-08 081524.png', caption: 'უსაფრთხოების წესების ინსტრუქტაჟი' },
+        { src: './images/Screenshot 2026-12-08 081536.png', caption: 'პრაქტიკული მუშაობა ლაბორატორიაში' },
+        { src: './images/Screenshot 2026-12-08 081544.png', caption: 'ახალბედა წევრების მომზადება' },
+        { src: './images/Screenshot 2026-12-08 081551.png', caption: 'ექსპერიმენტის პროცედურის შესწავლა' }
+      ],
+      'ph-drinks-research': [
+        { src: './images/Screenshot 2026-12-08 081559.png', caption: 'სასმელების pH-ის კვლევა' },
+        { src: './images/Screenshot 2026-12-08 081606.png', caption: 'ნიმუშების მჟავა-ტუტოვანი ანალიზი' },
+        { src: './images/Screenshot 2026-12-08 081616.png', caption: 'ინდიკატორებით ტესტირება' },
+        { src: './images/Screenshot 2026-12-08 081624.png', caption: 'pH-ის მაჩვენებლების შედარება' },
+        { src: './images/Screenshot 2026-12-08 081636.png', caption: 'ლაბორატორიული შედეგების აღრიცხვა' },
+        { src: './images/Screenshot 2026-12-08 081646.png', caption: 'კვლევის დასკვნების განხილვა' }
+      ],
+      'noka-factory-visit': [
+        { src: './images/Screenshot 2026-12-08 081657.png', caption: 'ვიზიტი ლიმონათის საწარმო „ნოკაში“' },
+        { src: './images/Screenshot 2026-12-08 081835.png', caption: 'წყლის ფილტრაციის ხაზის დათვალიერება' },
+        { src: './images/Screenshot 2026-12-08 081845.png', caption: 'წარმოების ტექნოლოგიური პროცესი' },
+        { src: './images/Screenshot 2026-12-08 081853.png', caption: 'კარბონაციისა და ჩამოსხმის ეტაპი' },
+        { src: './images/Screenshot 2026-12-08 081917.png', caption: 'საგანმანათლებლო ექსკურსია საწარმოში' },
+        { src: './images/Screenshot 2026-12-08 082010.png', caption: 'კლუბის წევრები საწარმო „ნოკაში“' }
+      ],
+      'microorganisms-grade3': [
+        { src: './images/Screenshot 2026-12-08 082019.png', caption: 'მიკროორგანიზმების შესწავლა მიკროსკოპით' },
+        { src: './images/Screenshot 2026-12-08 082028.png', caption: 'ბუნების გაკვეთილი III ა კლასისთვის' },
+        { src: './images/Screenshot 2026-12-08 082037.png', caption: 'მიკროსკოპული პრეპარატების დათვალიერება' },
+        { src: './images/Screenshot 2026-12-08 082047.png', caption: 'სახალისო ექსპერიმენტები პატარებთან ერთად' },
+        { src: './images/Screenshot 2026-12-08 082054.png', caption: 'ერთუჯრედიანების სამყარო' },
+        { src: './images/Screenshot 2026-12-08 082104.png', caption: 'თანატოლთა განათლების პროცესი' }
+      ],
+      'dna-extraction-banana': [
+        { src: './images/Screenshot 2026-12-08 082115.png', caption: 'დნმ-ის გამოყოფა ბანანიდან' },
+        { src: './images/Screenshot 2026-12-08 082122.png', caption: 'მოლეკულური ბიოლოგიის ექსპერიმენტი' },
+        { src: './images/Screenshot 2026-12-08 082130.png', caption: 'უჯრედული მემბრანების დაშლის ეტაპი' },
+        { src: './images/Screenshot 2026-12-08 082138.png', caption: 'დნმ-ის პრეციპიტაცია' },
+        { src: './images/Screenshot 2026-12-08 082148.png', caption: 'გენეტიკური მასალის ვიზუალიზაცია' },
+        { src: './images/Screenshot 2026-12-08 082209.png', caption: 'ექსპერიმენტის შედეგების განხილვა' }
+      ],
+      'down-syndrome-awareness': [
+        { src: './images/Screenshot 2026-12-08 082308.png', caption: 'შეხვედრა CUE-ს მედიცინის ფაკულტეტის სტუდენტებთან' },
+        { src: './images/Screenshot 2026-12-08 082347.png', caption: 'ინგლისურენოვანი პრეზენტაცია გენეტიკაზე' },
+        { src: './images/Screenshot 2026-12-08 082355.png', caption: 'ცნობიერების ამაღლების სემინარი' },
+        { src: './images/Screenshot 2026-12-08 082438.png', caption: 'დისკუსია სტუმრებთან' },
+        { src: './images/Screenshot 2026-12-08 082445.png', caption: 'კლუბის წევრები და მომხსენებლები' },
+        { src: './images/Screenshot 2026-12-08 082453.png', caption: 'ერთობლივი სამახსოვრო ფოტო' }
+      ],
+      'stem-festival-may7': [
+        { src: './images/Screenshot 2026-12-08 082503.png', caption: 'საბუნებისმეტყველო კვირეული და STEM ფესტივალი' },
+        { src: './images/Screenshot 2026-12-08 082518.png', caption: 'მარტივი მექანიზმების პრეზენტაცია' },
+        { src: './images/Screenshot 2026-12-08 082526.png', caption: 'ქიმიური და ფიზიკური ცდების გამოფენა' },
+        { src: './images/Screenshot 2026-12-08 082615.png', caption: 'ფესტივალის მონაწილეები' },
+        { src: './images/Screenshot 2026-12-08 082621.png', caption: 'ინტერაქტიული ექსპერიმენტები' },
+        { src: './images/Screenshot 2026-12-08 082628.png', caption: 'STEM ფესტივალის სტუმრები' }
+      ],
+      'first-aid-training-may8': [
+        { src: './images/Screenshot 2026-12-08 082641.png', caption: 'პირველადი დახმარების ტრენინგი უნივერსიტეტში' },
+        { src: './images/Screenshot 2026-12-08 082733.png', caption: 'გულ-ფილტვის რეანიმაციის (CPR) პრაქტიკა' },
+        { src: './images/Screenshot 2026-12-08 082742.png', caption: 'საერთაშორისო სტუდენტების მასტერკლასი' },
+        { src: './images/Screenshot 2026-12-08 082751.png', caption: 'გადაუდებელი დახმარების სიმულაცია' },
+        { src: './images/Screenshot 2026-12-08 082757.png', caption: 'სისხლდენის შეჩერების ტექნიკის შესწავლა' },
+        { src: './images/Screenshot 2026-12-08 082812.png', caption: 'ტრენინგის მონაწილეები CUE-ში' }
+      ],
+      'creative-models-exhibition': [
+        { src: './images/Screenshot 2026-12-08 082849.png', caption: 'შემოქმედებითი მოდელების გამოფენა' },
+        { src: './images/Screenshot 2026-12-08 082856.png', caption: 'ხელნაკეთი სამეცნიერო მაკეტები' },
+        { src: './images/Screenshot 2026-12-08 082904.png', caption: 'ქიმიისა და ბიოლოგიის მოდელები' },
+        { src: './images/Screenshot 2026-12-08 082911.png', caption: 'გენეტიკური სტრუქტურების მაკეტი' },
+        { src: './images/Screenshot 2026-12-08 082921.png', caption: 'მოსწავლეთა ნამუშევრების პრეზენტაცია' },
+        { src: './images/Screenshot 2026-12-08 082930.png', caption: 'გამოფენის მონაწილეები' }
+      ],
+      'acids-bases-neutralization': [
+        { src: './images/Screenshot 2026-12-08 082942.png', caption: 'მჟავებისა და ტუტეების კვლევა' },
+        { src: './images/Screenshot 2026-12-08 083021.png', caption: 'ნეიტრალიზაციის რეაქცია ლაბორატორიაში' },
+        { src: './images/Screenshot 2026-12-08 083029.png', caption: 'ინდიკატორების ფერის ცვლილება' },
+        { src: './images/Screenshot 2026-12-08 083051.png', caption: 'ანტაციდების მოქმედების მოდელირება' },
+        { src: './images/Screenshot 2026-12-08 083101.png', caption: 'პრაქტიკული ცდები ქიმიაში' }
+      ],
+      'scientific-dialogue-2026': [
+        { src: './images/Screenshot 2026-12-08 083133.png', caption: 'პროექტი „სამეცნიერო დიალოგი“' },
+        { src: './images/Screenshot 2026-12-08 083143.png', caption: 'მაგნიუმის წვის ექსპერიმენტი' },
+        { src: './images/Screenshot 2026-12-08 083158.png', caption: 'ელვარე ნათებაზე დაკვირვება' },
+        { src: './images/Screenshot 2026-12-08 083204.png', caption: 'ტუტისა და მჟავის ურთიერთქმედება' },
+        { src: './images/Screenshot 2026-12-08 083233.png', caption: 'STEM ვორქშოპის მონაწილეები' }
+      ],
+      'marie-curie-anniversary': [
+        { src: './images/Screenshot 2026-12-08 083238.png', caption: 'მარი სკლოდოვსკა-კიურის იუბილე' },
+        { src: './images/Screenshot 2026-12-08 083244.png', caption: 'პოლონიუმისა და რადიუმის აღმოჩენის ისტორია' },
+        { src: './images/Screenshot 2026-12-09 002045.png', caption: 'მოხსენებები ნობელიანტი მეცნიერის შესახებ' },
+        { src: './images/Screenshot 2026-12-09 004108.png', caption: 'ქიმიის კლუბის თემატური შეხვედრა' },
+        { src: './images/Screenshot 2026-12-09 005217.png', caption: 'შეხვედრის შეჯამება' }
+      ]
+    };
+
+    const partners = [
+      {
+        name: 'ევროპის ცენტრალური უნივერსიტეტი (CUE)',
+        status: 'აქტიური თანამშრომლობა',
+        meta: 'მიმდინარე პარტნიორობა',
+        desc: 'ერთობლივი შეხვედრები მედიცინის ფაკულტეტის სტუდენტებთან, პირველადი დახმარებისა (CPR) და გენეტიკის პრაქტიკული ვორქშოპები.',
+        logo: './images/Screenshot 2026-12-09 004108.png'
+      }
+    ];
+
+    const state = {
+      cat: 'all',
+      query: '',
+      items: [...activities],
+      modalIdx: 0,
+      lbPhotos: [],
+      lbIdx: 0
+    };
+
+    const getCat = id => categories.find(c => c.id === id) || categories[0];
+
+    function syncIcons() {
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderMeeting() {
+      $('meetingMonth').textContent = nextMeeting.month;
+      $('meetingDay').textContent = nextMeeting.day;
+      $('meetingTitle').textContent = nextMeeting.title;
+      $('meetingDate').textContent = nextMeeting.date;
+      $('meetingTime').textContent = nextMeeting.time;
+      $('meetingPlace').textContent = nextMeeting.place;
+      $('meetingNote').textContent = nextMeeting.note;
+    }
+
+    function renderTabs() {
+      $('categoryTabs').innerHTML = categories.map(cat => {
+        const count = cat.id === 'all'
+          ? activities.length
+          : activities.filter(a => a.category === cat.id).length;
+        const active = state.cat === cat.id ? 'active' : '';
+        return `
+          <button data-cat="${cat.id}" class="tab-btn cursor-pointer ${active}">
+            <span>${cat.label}</span>
+            <span class="ml-1 text-[11px] opacity-65">(${count})</span>
+          </button>
+        `;
+      }).join('');
+      $('archiveSubtitle').textContent = getCat(state.cat).desc;
+    }
+
+    function renderArchive() {
+      const q = state.query.trim().toLowerCase();
+      state.items = activities.filter(item => {
+        if (state.cat !== 'all' && item.category !== state.cat) return false;
+        if (!q) return true;
+        return item.title.toLowerCase().includes(q)
+          || item.summary.toLowerCase().includes(q)
+          || item.body.some(p => p.toLowerCase().includes(q));
+      });
+
+      const featured = $('featuredCard');
+      const grid = $('cardsGrid');
+
+      if (!state.items.length) {
+        featured.innerHTML = '';
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-lg p-12 text-center border border-[#E2DFD6]">
+            <h4 class="font-serif-ka font-bold text-[#181E4B] text-lg">აქტივობა ვერ მოიძებნა</h4>
+            <p class="text-sm text-[#5A6072] mt-1">სცადეთ სხვა საძიებო სიტყვა ან აირჩიეთ „ყველა“.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const hasFeatured = state.cat === 'all' && !q && state.items.length > 3;
+
+      if (hasFeatured) {
+        const item = state.items[0];
+        const cat = getCat(item.category);
+        const photos = galleryMap[item.id] || [];
+        featured.innerHTML = `
+          <article data-open="0" class="archive-card bg-white border border-[#E2DFD6] rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 cursor-pointer group">
+            <div class="lg:col-span-6 bg-[#EFECE4] overflow-hidden min-h-[240px]">
+              ${photos.length ? `<img src="${encodeURI(photos[0].src)}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500">` : ''}
+            </div>
+            <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-semibold mb-3">
+                  <span class="text-[#B81D24]">${cat.label}</span>
+                  <span class="text-[#C7C2B6]">•</span>
+                  <span class="text-[#5A6072]">${item.date}</span>
+                </div>
+                <h3 class="font-serif-ka text-xl sm:text-2xl font-bold text-[#181E4B] group-hover:text-[#B81D24] transition leading-snug mb-3">
+                  ${item.title}
+                </h3>
+                <p class="text-sm text-[#4A5060] leading-relaxed mb-4">${item.summary}</p>
+              </div>
+              <div class="pt-4 border-t border-[#EFECE4] flex items-center justify-between text-xs font-semibold">
+                <span class="text-[#5A6072]">${photos.length} ფოტო არქივში</span>
+                <span class="inline-flex items-center gap-1.5 text-[#181E4B] group-hover:text-[#B81D24] transition">
+                  <span>სრულად წაკითხვა</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+            </div>
+          </article>
+        `;
+      } else {
+        featured.innerHTML = '';
+      }
+
+      const offset = hasFeatured ? 1 : 0;
+      grid.innerHTML = state.items.slice(offset).map((item, i) => {
+        const idx = offset + i;
+        const cat = getCat(item.category);
+        const photos = galleryMap[item.id] || [];
+        return `
+          <article data-open="${idx}" class="archive-card bg-white border border-[#E2DFD6] rounded-lg overflow-hidden flex flex-col cursor-pointer group">
+            <div class="aspect-[16/10] bg-[#EFECE4] overflow-hidden border-b border-[#EFECE4]">
+              ${photos.length
+                ? `<img src="${encodeURI(photos[0].src)}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500">`
+                : `<div class="w-full h-full flex items-center justify-center text-xs text-[#7A8092]">ფოტო არ არის</div>`
+              }
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex items-center gap-2 text-[11px] font-semibold mb-2">
+                <span class="text-[#B81D24]">${cat.label}</span>
+                <span class="text-[#C7C2B6]">•</span>
+                <span class="text-[#5A6072]">${item.date}</span>
+              </div>
+              <h3 class="font-serif-ka text-base font-bold text-[#181E4B] group-hover:text-[#B81D24] transition leading-snug mb-2">
+                ${item.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-[#4A5060] line-clamp-3 leading-relaxed mb-4 flex-1">${item.summary}</p>
+              <div class="pt-3 border-t border-[#EFECE4] flex items-center justify-between text-xs font-semibold">
+                <span class="text-[#5A6072]">${photos.length} ფოტო</span>
+                <span class="inline-flex items-center gap-1 text-[#181E4B] group-hover:text-[#B81D24] transition">
+                  <span>დეტალები</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      syncIcons();
+    }
+
+    function renderPartners() {
+      $('partnersGrid').innerHTML = partners.map(p => `
+        <div class="bg-white border border-[#E2DFD6] rounded-lg overflow-hidden flex flex-col sm:flex-row">
+          <div class="sm:w-56 h-44 sm:h-auto shrink-0 border-b sm:border-b-0 sm:border-r border-[#EFECE4] bg-white p-5 flex items-center justify-center">
+            <img src="${encodeURI(p.logo)}" alt="${p.name}" loading="lazy" class="w-full h-full object-contain">
+          </div>
+          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-800 mb-1.5">${p.status}</div>
+              <h3 class="font-serif-ka text-lg sm:text-xl font-bold text-[#181E4B] leading-snug mb-2">${p.name}</h3>
+              <p class="text-xs sm:text-sm text-[#4A5060] leading-relaxed max-w-2xl">${p.desc}</p>
+            </div>
+            <div class="pt-3 mt-4 border-t border-[#EFECE4] text-xs font-medium text-[#5A6072]">${p.meta}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openDetail(index) {
+      if (!state.items.length) return;
+      state.modalIdx = (index + state.items.length) % state.items.length;
+      const item = state.items[state.modalIdx];
+      const cat = getCat(item.category);
+      const photos = galleryMap[item.id] || [];
+
+      $('modalIndex').textContent = `${state.modalIdx + 1} / ${state.items.length}`;
+      $('modalCat').textContent = cat.name;
+      $('modalMeta').textContent = `${item.date} • კლუბი „ნორჩი მეცნიერები“`;
+      $('modalTitle').textContent = item.title;
+      $('modalText').innerHTML = item.body.map(p => `<p>${p}</p>`).join('');
+      $('modalFacts').innerHTML = item.facts.map(f => `
+        <div class="p-3.5 rounded-md bg-[#F7F6F2] border border-[#E2DFD6]">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-[#B81D24]">${f.label}</div>
+          <div class="text-xs sm:text-sm font-semibold text-[#181E4B] mt-0.5">${f.value}</div>
+        </div>
+      `).join('');
+
+      $('modalDots').innerHTML = state.items.map((_, i) => `
+        <button data-dot="${i}" class="h-1.5 rounded-full transition cursor-pointer ${
+          i === state.modalIdx ? 'w-5 bg-[#B81D24]' : 'w-1.5 bg-[#D4D0C5] hover:bg-[#181E4B]'
+        }" aria-label="აქტივობა ${i + 1}"></button>
+      `).join('');
+
+      const wrap = $('modalGalleryWrap');
+      if (!photos.length) {
+        wrap.classList.add('hidden');
+      } else {
+        wrap.classList.remove('hidden');
+        $('modalGallery').innerHTML = photos.map((p, i) => `
+          <figure data-photo-id="${item.id}" data-photo-idx="${i}" class="group rounded-md overflow-hidden border border-[#E2DFD6] bg-[#F7F6F2] flex flex-col cursor-pointer hover:border-[#181E4B]/50 transition">
+            <div class="aspect-[4/3] overflow-hidden bg-[#EFECE4]">
+              <img src="${encodeURI(p.src)}" alt="${p.caption || ''}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            </div>
+            ${p.caption ? `<figcaption class="p-2.5 text-xs text-[#4A5060] bg-white">${p.caption}</figcaption>` : ''}
+          </figure>
+        `).join('');
+      }
+
+      $('detailModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      syncIcons();
+    }
+
+    function closeDetail() {
+      $('detailModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function openLightbox(itemId, idx) {
+      state.lbPhotos = galleryMap[itemId] || [];
+      if (!state.lbPhotos.length) return;
+      state.lbIdx = idx;
+      renderLightbox();
+      $('lightbox').classList.remove('hidden');
+      syncIcons();
+    }
+
+    function renderLightbox() {
+      const photo = state.lbPhotos[state.lbIdx];
+      $('lbImg').src = encodeURI(photo.src);
+      $('lbImg').alt = photo.caption || '';
+      $('lbCaption').textContent = `${photo.caption || ''} (${state.lbIdx + 1} / ${state.lbPhotos.length})`;
+    }
+
+    function closeLightbox() {
+      $('lightbox').classList.add('hidden');
+    }
+
+    function stepLightbox(dir) {
+      if (!state.lbPhotos.length) return;
+      state.lbIdx = (state.lbIdx + dir + state.lbPhotos.length) % state.lbPhotos.length;
+      renderLightbox();
+    }
+
+    // UI events
+    $('categoryTabs').addEventListener('click', e => {
+      const btn = e.target.closest('[data-cat]');
+      if (!btn) return;
+      state.cat = btn.dataset.cat;
+      renderTabs();
+      renderArchive();
+    });
+
+    $('searchInput').addEventListener('input', e => {
+      state.query = e.target.value;
+      renderArchive();
+    });
+
+    document.addEventListener('click', e => {
+      const card = e.target.closest('[data-open]');
+      if (card) return openDetail(Number(card.dataset.open));
+
+      const dot = e.target.closest('[data-dot]');
+      if (dot) return openDetail(Number(dot.dataset.dot));
+
+      const fig = e.target.closest('[data-photo-id]');
+      if (fig) return openLightbox(fig.dataset.photoId, Number(fig.dataset.photoIdx));
+    });
+
+    $('btnCloseModal').addEventListener('click', closeDetail);
+    $('btnPrevItem').addEventListener('click', () => openDetail(state.modalIdx - 1));
+    $('btnNextItem').addEventListener('click', () => openDetail(state.modalIdx + 1));
+    $('detailModal').addEventListener('click', e => {
+      if (e.target.id === 'detailModal') closeDetail();
+    });
+
+    $('btnCloseLb').addEventListener('click', closeLightbox);
+    $('btnPrevLb').addEventListener('click', () => stepLightbox(-1));
+    $('btnNextLb').addEventListener('click', () => stepLightbox(1));
+    $('lightbox').addEventListener('click', e => {
+      if (e.target.id === 'lightbox') closeLightbox();
+    });
+
+    // keyboard navigation
+    document.addEventListener('keydown', e => {
+      if (!$('lightbox').classList.contains('hidden')) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') stepLightbox(1);
+        if (e.key === 'ArrowLeft') stepLightbox(-1);
+        return;
+      }
+
+      if ($('detailModal').classList.contains('hidden')) return;
+      if (e.target.matches('input, textarea')) return;
+      if (e.key === 'Escape') closeDetail();
+      if (e.key === 'ArrowRight') openDetail(state.modalIdx + 1);
+      if (e.key === 'ArrowLeft') openDetail(state.modalIdx - 1);
+    });
+
+    $('statTotal').textContent = activities.length;
+    $('statPhotos').textContent = Object.values(galleryMap).reduce((sum, list) => sum + list.length, 0);
+
+    renderMeeting();
+    renderTabs();
+    renderArchive();
+    renderPartners();
+    syncIcons();
+  </script>
+</body>
+</html>
